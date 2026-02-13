@@ -1,0 +1,175 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Background */
+body{
+    background:linear-gradient(135deg,#79a7d3,#7fc4b8);
+    min-height: 100vh;
+    padding:30px;
+}
+
+/* Title */
+h1{
+    text-align:center;
+    color:#fff;
+    margin-bottom:30px;
+    text-shadow:0 2px 8px rgba(0,0,0,0.3);
+}
+
+/* Section headings */
+h2{
+    color:#5a5a8a;
+    margin-bottom:15px;
+}
+
+/* Layout wrapper */
+body{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* Form + Events row */
+form,
+#eventContainer,
+#demoContent,
+.controls{
+    width:100%;
+}
+
+/* Dashboard row */
+form{
+    background:#eef1f6;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.2);
+    max-width:320px;
+}
+
+/* Labels */
+label{
+    font-weight:600;
+    color:#444;
+}
+
+/* Inputs */
+input,select,textarea{
+    width:100%;
+    padding:9px;
+    margin-top:5px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    transition:.25s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline:none;
+    border-color:#7a6ee6;
+    box-shadow:0 0 6px rgba(122,110,230,0.4);
+}
+
+/* Buttons */
+button{
+    background:linear-gradient(90deg,#6a7cf7,#9b59b6);
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.25s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 6px 14px rgba(0,0,0,0.2);
+}
+
+/* Horizontal rule */
+hr{
+    border:none;
+    height:1px;
+    background:#ddd;
+    margin:35px 0;
+    width:100%;
+    max-width:900px;
+}
+
+/* Events buttons */
+#clearAllBtn,
+#addSampleBtn{
+    margin-right:10px;
+    margin-bottom:15px;
+}
+
+/* Events panel */
+#eventContainer{
+    background:#eef1f6;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.2);
+    min-height:140px;
+    max-width:550px;
+}
+
+/* Empty state */
+.empty-state{
+    text-align:center;
+    color:#888;
+    font-style:italic;
+}
+
+/* Event card */
+.event-card{
+    background:linear-gradient(135deg,#dbe4ee,#cfd9df);
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:15px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+.event-card h3{
+    margin-bottom:5px;
+}
+
+.event-card span{
+    display:inline-block;
+    background:#7c83fd;
+    color:white;
+    padding:3px 10px;
+    border-radius:20px;
+    font-size:12px;
+    margin:6px 0;
+}
+
+/* Demo panel */
+#demoContent{
+    background:#eef1f6;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.2);
+    max-width:900px;
+    text-align:left;
+    font-weight:500;
+}
+
+/* Responsive layout */
+@media(min-width:900px){
+
+    /* side-by-side layout */
+    form{
+        float:left;
+        margin-right:30px;
+    }
+
+    #eventContainer{
+        float:left;
+    }
+}
